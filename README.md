@@ -13,5 +13,5 @@ Full-time AI user in Shanghai. Mostly supervising coding agents while they build
 - **Linkget:** [linkget.popcornnn.xyz](https://linkget.popcornnn.xyz) — save social photos, Live Photos, videos, and X/web articles to macOS Photos or Markdown folders via CLI, Raycast, or MCP ([`linkget`](https://github.com/Popcornnnnnnnn/linkget))
 - **SpecPack:** [specpack.popcornnn.xyz](https://specpack.popcornnn.xyz) — open-source invariants, dead ends, and Guided Taste Interviews so coding agents rebuild personal software cleanly ([`specpack`](https://github.com/Popcornnnnnnnn/specpack))
 - **Photo Search:** [`photo-search`](https://github.com/Popcornnnnnnnn/photo-search) — local-first semantic search for Apple Photos on macOS
-- **AI-SLOP:** [`ai-slop`](https://github.com/Popcornnnnnnnn/ai-slop) — real-time Chrome MV3 extension slamming a giant transparent `SLOP` rubber stamp on Xiaohongshu & X AI slop, clickbait covers, and shill replies
+- **SlopStamp:** [`ai-slop`](https://github.com/Popcornnnnnnnn/ai-slop) — real-time Chrome MV3 extension slamming a giant transparent `SLOP` rubber stamp on Xiaohongshu, Bilibili & X AI slop, soft ads, product promos, and shill replies
 - **macOS & AI Tooling:** [`WordTail`](https://github.com/Popcornnnnnnnn/word-tail) · [`Personal Skills`](https://github.com/Popcornnnnnnnn/personal-skills)
