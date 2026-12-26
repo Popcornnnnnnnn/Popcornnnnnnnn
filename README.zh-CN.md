@@ -6,7 +6,7 @@
 
 - **个人工作室：** [popcornnn.xyz](https://popcornnn.xyz) · [LinkedIn](https://www.linkedin.com/in/weizhi-wang-dev/)
 - **Daily Brief：** [brief.popcornnn.xyz](https://brief.popcornnn.xyz) — 每日 AI、安全与开源技术大报（[`daily-brief`](https://github.com/Popcornnnnnnnn/daily-brief)）
-- **偷瞄 Peek：** [peek.popcornnn.xyz](https://peek.popcornnn.xyz/) — 在 Mac 菜单栏预览飞书消息、图片和上下文。
+- **[阅后未读](https://github.com/Popcornnnnnnnn/feishu-peek)** · [peek.popcornnn.xyz](https://peek.popcornnn.xyz/) — 在 Mac 菜单栏预览飞书消息、图片和上下文，不主动触发已读回执。
 - **Earprint：** [earprint.popcornnn.xyz](https://earprint.popcornnn.xyz) — 100% 本地运行的 iOS 3D 耳机收藏卡应用（[`earprint`](https://github.com/Popcornnnnnnnn/earprint)）
 - **Watchpost：** [watchpost.popcornnn.xyz](https://watchpost.popcornnn.xyz) — 面向编程智能体的无界面本地后台桥接器（[`watchpost`](https://github.com/Popcornnnnnnnn/watchpost)）
 - **Phone 3D UI Studio：** [phone3d.popcornnn.xyz](https://phone3d.popcornnn.xyz) — 浏览器可玩的 3D iPhone UI 展台与 Elastic Tray 物理游乐场，支持手机扫码 WebRTC 配对（[`phone-3d-ui-studio`](https://github.com/Popcornnnnnnnn/phone-3d-ui-studio)）
