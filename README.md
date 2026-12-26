@@ -6,6 +6,7 @@ Full-time AI user in Shanghai. Mostly supervising coding agents while they build
 
 - **Personal Studio:** [popcornnn.xyz](https://popcornnn.xyz) · [LinkedIn](https://www.linkedin.com/in/weizhi-wang-dev/)
 - **Daily Brief:** [brief.popcornnn.xyz](https://brief.popcornnn.xyz) — daily AI, security & open-source technical broadsheet ([`daily-brief`](https://github.com/Popcornnnnnnnn/daily-brief))
+- **Peek (偷瞄):** [peek.popcornnn.xyz](https://peek.popcornnn.xyz/?lang=en) — preview Feishu messages, images and recent conversation history in the Mac menu bar.
 - **Earprint:** [earprint.popcornnn.xyz](https://earprint.popcornnn.xyz) — 100% on-device iOS 3D headphone collector cards ([`earprint`](https://github.com/Popcornnnnnnnn/earprint))
 - **Watchpost:** [watchpost.popcornnn.xyz](https://watchpost.popcornnn.xyz) — headless local background bridge for coding agents ([`watchpost`](https://github.com/Popcornnnnnnnn/watchpost))
 - **Phone 3D UI Studio:** [phone3d.popcornnn.xyz](https://phone3d.popcornnn.xyz) — browser-playable 3D iPhone UI showcase & Elastic Tray physics playground with QR phone pairing ([`phone-3d-ui-studio`](https://github.com/Popcornnnnnnnn/phone-3d-ui-studio))
