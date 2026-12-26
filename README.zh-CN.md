@@ -14,4 +14,5 @@
 - **SpecPack：** [specpack.popcornnn.xyz](https://specpack.popcornnn.xyz) — 开源核心不变量、踩坑记录与引导品味访谈，让编程智能体干净重建个人软件（[`specpack`](https://github.com/Popcornnnnnnnn/specpack)）
 - **Photo Search：** [`photo-search`](https://github.com/Popcornnnnnnnn/photo-search) — macOS 上的 Apple 照片库本地优先语义搜索工具
 - **SlopStamp：** [`ai-slop`](https://github.com/Popcornnnnnnnn/ai-slop) — 实时给小红书、B站与 X 的 AI 垃圾帖、推广软广、标题党封面与水军评论盖上透明 `SLOP` 大章的 Chrome MV3 扩展
+- **Video Markup：** [`video-markup`](https://github.com/Popcornnnnnnnn/video-markup) — T3 Code 视频圈画增强插件：支持内嵌、放大与真全屏随手圈画并实时同步草稿
 - **macOS 与 AI 工具集：** [`WordTail`](https://github.com/Popcornnnnnnnn/word-tail) · [`Personal Skills`](https://github.com/Popcornnnnnnnn/personal-skills)
