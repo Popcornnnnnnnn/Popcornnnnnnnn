@@ -14,4 +14,5 @@ Full-time AI user in Shanghai. Mostly supervising coding agents while they build
 - **SpecPack:** [specpack.popcornnn.xyz](https://specpack.popcornnn.xyz) — open-source invariants, dead ends, and Guided Taste Interviews so coding agents rebuild personal software cleanly ([`specpack`](https://github.com/Popcornnnnnnnn/specpack))
 - **Photo Search:** [`photo-search`](https://github.com/Popcornnnnnnnn/photo-search) — local-first semantic search for Apple Photos on macOS
 - **SlopStamp:** [`ai-slop`](https://github.com/Popcornnnnnnnn/ai-slop) — real-time Chrome MV3 extension slamming a giant transparent `SLOP` rubber stamp on Xiaohongshu, Bilibili & X AI slop, soft ads, product promos, and shill replies
+- **Video Markup:** [`video-markup`](https://github.com/Popcornnnnnnnn/video-markup) — T3 Code enhancement plugin for direct in-player video circling (inline, expanded & fullscreen) with live draft sync
 - **macOS & AI Tooling:** [`WordTail`](https://github.com/Popcornnnnnnnn/word-tail) · [`Personal Skills`](https://github.com/Popcornnnnnnnn/personal-skills)
