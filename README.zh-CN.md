@@ -9,7 +9,7 @@
 - **[阅后未读](https://github.com/Popcornnnnnnnn/feishu-peek)** · [peek.popcornnn.xyz](https://peek.popcornnn.xyz/) — 在 Mac 菜单栏预览飞书消息、图片和上下文，不主动触发已读回执。
 - **Earprint：** [earprint.popcornnn.xyz](https://earprint.popcornnn.xyz) — 100% 本地运行的 iOS 3D 耳机收藏卡应用（[`earprint`](https://github.com/Popcornnnnnnnn/earprint)）
 - **Watchpost：** [watchpost.popcornnn.xyz](https://watchpost.popcornnn.xyz) — 面向编程智能体的无界面本地后台桥接器（[`watchpost`](https://github.com/Popcornnnnnnnn/watchpost)）
-- **Phone 3D UI Studio：** [phone3d.popcornnn.xyz](https://phone3d.popcornnn.xyz) — 浏览器可玩的 3D iPhone UI 展台与 Elastic Tray 物理游乐场，支持手机扫码 WebRTC 配对（[`phone-3d-ui-studio`](https://github.com/Popcornnnnnnnn/phone-3d-ui-studio)）
+- **Phone 3D UI Studio：** [phone3d.popcornnn.xyz](https://phone3d.popcornnn.xyz) — 用手机扫码，转动手机就能操控浏览器里的 3D iPhone 或 Pixel（[`phone-3d-ui-studio`](https://github.com/Popcornnnnnnnn/phone-3d-ui-studio)）
 - **Port Tools：** [port-tools.popcornnn.xyz](https://port-tools.popcornnn.xyz) — 本地优先的 macOS 菜单栏工具，把 localhost 端口还原为仓库、worktree 与 `*.localhost` 路由（[`port-tools`](https://github.com/Popcornnnnnnnn/port-tools)）
 - **Linkget：** [linkget.popcornnn.xyz](https://linkget.popcornnn.xyz) — 通过 CLI、Raycast 或 MCP 将社媒图片、实况照片、视频与 X/网页长文保存到 macOS 照片或 Markdown 目录（[`linkget`](https://github.com/Popcornnnnnnnn/linkget)）
 - **SpecPack：** [specpack.popcornnn.xyz](https://specpack.popcornnn.xyz) — 开源核心不变量、踩坑记录与引导品味访谈，让编程智能体干净重建个人软件（[`specpack`](https://github.com/Popcornnnnnnnn/specpack)）
